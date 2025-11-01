@@ -1,0 +1,47 @@
+[2025-07-07 02:07:10 +0000] [19251] [INFO] Starting gunicorn 23.0.0
+[2025-07-07 02:07:10 +0000] [19251] [INFO] Listening at: http://0.0.0.0:5000 (19251)
+[2025-07-07 02:07:10 +0000] [19251] [INFO] Using worker: sync
+[2025-07-07 02:07:10 +0000] [19252] [INFO] Booting worker with pid: 19252
+[2025-07-07 02:07:10 +0000] [19253] [INFO] Booting worker with pid: 19253
+[2025-07-07 02:07:10 +0000] [19254] [INFO] Booting worker with pid: 19254
+[2025-07-07 02:07:10 +0000] [19255] [INFO] Booting worker with pid: 19255
+[2025-07-07 02:07:54 +0000] [19251] [CRITICAL] WORKER TIMEOUT (pid:19253)
+[2025-07-07 02:07:54 +0000] [19253] [ERROR] Error handling request (no URI read)
+Traceback (most recent call last):
+  File "/home/ubuntu/aws-live/venv/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 133, in handle
+    req = next(parser)
+          ^^^^^^^^^^^^
+  File "/home/ubuntu/aws-live/venv/lib/python3.12/site-packages/gunicorn/http/parser.py", line 41, in __next__
+    self.mesg = self.mesg_class(self.cfg, self.unreader, self.source_addr, self.req_count)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/aws-live/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 259, in __init__
+    super().__init__(cfg, unreader, peer_addr)
+  File "/home/ubuntu/aws-live/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 60, in __init__
+    unused = self.parse(self.unreader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/aws-live/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 271, in parse
+    self.get_data(unreader, buf, stop=True)
+  File "/home/ubuntu/aws-live/venv/lib/python3.12/site-packages/gunicorn/http/message.py", line 262, in get_data
+    data = unreader.read()
+           ^^^^^^^^^^^^^^^
+  File "/home/ubuntu/aws-live/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 36, in read
+    d = self.chunk()
+        ^^^^^^^^^^^^
+  File "/home/ubuntu/aws-live/venv/lib/python3.12/site-packages/gunicorn/http/unreader.py", line 63, in chunk
+    return self.sock.recv(self.mxchunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/aws-live/venv/lib/python3.12/site-packages/gunicorn/workers/base.py", line 204, in handle_abort
+    sys.exit(1)
+SystemExit: 1
+[2025-07-07 02:07:54 +0000] [19253] [INFO] Worker exiting (pid: 19253)
+[2025-07-07 02:07:54 +0000] [19256] [INFO] Booting worker with pid: 19256
+[2025-07-07 04:28:33 +0000] [19251] [INFO] Handling signal: hup
+[2025-07-07 04:28:33 +0000] [19251] [INFO] Hang up: Master
+[2025-07-07 04:28:33 +0000] [19251] [ERROR] Worker (pid:19252) was sent SIGHUP!
+[2025-07-07 04:28:33 +0000] [19251] [ERROR] Worker (pid:19254) was sent SIGHUP!
+[2025-07-07 04:28:33 +0000] [19251] [ERROR] Worker (pid:19255) was sent SIGHUP!
+[2025-07-07 04:28:33 +0000] [19251] [ERROR] Worker (pid:19256) was sent SIGHUP!
+[2025-07-07 04:28:33 +0000] [19731] [INFO] Booting worker with pid: 19731
+[2025-07-07 04:28:33 +0000] [19732] [INFO] Booting worker with pid: 19732
+[2025-07-07 04:28:33 +0000] [19733] [INFO] Booting worker with pid: 19733
+[2025-07-07 04:28:33 +0000] [19734] [INFO] Booting worker with pid: 19734

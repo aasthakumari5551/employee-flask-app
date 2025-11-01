@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Added</title>
+  <style>
+    body {
+      background: linear-gradient(120deg, #89f7fe, #66a6ff);
+      font-family: "Segoe UI", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .box {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+    h2 { color: #333; }
+    p { color: #555; font-size: 16px; }
+    a {
+      display: inline-block;
+      margin-top: 15px;
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    a:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>✅ Employee Added Successfully!</h2>
+    <p><strong>Name:</strong> {{ name }}</p>
+    <p><strong>Employee ID:</strong> {{ emp_id }}</p>
+
+    <div>
+      <a href="/">➕ Add Another Employee</a><br>
+      <a href="/getemp">🔍 View Employee</a>
+    </div>
+  </div>
+</body>
+</html>

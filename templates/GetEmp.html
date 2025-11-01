@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fetch Employee Information</title>
+</head>
+<body bgcolor="lightgrey">
+    <center>
+        <font color="black" size="5" style="font-family: avenir;">
+            <h1 style="color: DodgerBlue;">Fetch Employee Information</h1>
+
+            <form action="/getemp" method="POST" autocomplete="on">
+                <h2 style="color: grey;">Enter Employee ID</h2>
+                
+                <label for="emp_id">Employee ID:</label><br>
+                <input style="height:25px;font-size:14pt;" 
+                       type="number" 
+                       id="emp_id" 
+                       name="emp_id" 
+                       required 
+                       autofocus><br><br>
+
+                <button type="submit" 
+                        style="background: grey; height: 45px; width: 200px; color: white; font:oblique;">
+                    FETCH INFO
+                </button><br><br>
+
+                <button type="button" 
+                        onclick="window.location.href='/'" 
+                        style="background: white; height: 45px; width: 200px; color: black; font:oblique;">
+                    GO TO ADD EMPLOYEE PAGE
+                </button>
+            </form>
+        </font>
+    </center>
+</body>
+</html>
